@@ -1,0 +1,42 @@
+[
+  {
+    "pregunta": "¿Cuál es la capital de Francia?",
+    "opciones": ["Berlín", "Madrid", "París", "Roma"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Cuál es el río más largo del mundo?",
+    "opciones": ["Nilo", "Amazonas", "Yangtsé", "Misisipi"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Quién escribió 'Cien años de soledad'?",
+    "opciones": ["Mario Vargas Llosa", "Gabriel García Márquez", "Julio Cortázar", "Pablo Neruda"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿Cuál es el elemento químico con el símbolo 'O'?",
+    "opciones": ["Oro", "Oxígeno", "Plata", "Hidrógeno"],
+    "correcta": 1
+  },
+  {
+    "pregunta": "¿En qué año llegó el hombre a la Luna?",
+    "opciones": ["1965", "1969", "1971", "1973"],
+    "correcta": 1
+  },  
+  {
+    "pregunta": "¿Cuál es la moneda oficial de Japón?",
+    "opciones": ["Yen", "Won", "Dólar", "Euro"],
+    "correcta": 0
+  },
+  {
+    "pregunta": "¿Quién pintó la Mona Lisa?",
+    "opciones": ["Vincent van Gogh", "Pablo Picasso", "Leonardo da Vinci", "Claude Monet"],
+    "correcta": 2
+  },
+  {
+    "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
+    "opciones": ["Tierra", "Saturno", "Júpiter", "Marte"],
+    "correcta": 2
+  }
+]
